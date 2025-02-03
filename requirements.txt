@@ -1,0 +1,11 @@
+matplotlib
+numpy
+pandas
+pyunpack
+scikit-learn
+sympy
+tqdm
+einops
+transformers
+peft
+# install pytorch and cuda following readme
